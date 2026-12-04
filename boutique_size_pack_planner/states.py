@@ -1,3 +1,3 @@
-"""Planned for BP-02. Build exact purchase-state transitions."""
+"""Define exact inputs and purchase states. Planned work for BP-01 (#2)."""
 
-TICKET = "BP-02"
+TICKET = "BP-01"

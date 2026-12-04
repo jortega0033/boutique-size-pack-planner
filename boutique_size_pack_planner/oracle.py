@@ -1,3 +1,3 @@
-"""Planned for BP-04. Compare exhaustive purchase quantities."""
+"""Run the independent 300-case exhaustive reference. Planned work for BP-04 (#5)."""
 
 TICKET = "BP-04"

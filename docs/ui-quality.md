@@ -4,4 +4,6 @@ The phase 1 browser ticket covers the workflow in [the plan](PROJECT-PLAN.md). K
 
 Put source IDs, units and revision keys beside the results. Keep the primary report in a labelled table that can be read with the keyboard.
 
+Let the user choose a budget and inspect each trade-off point. Show each point's spend, coverage, surplus and certificate status in text. Mark an unfinished view clearly.
+
 Check the workflow with the keyboard, light and dark system themes, and 200 percent zoom. Use a 375 CSS pixel viewport and a desktop viewport. Confirm the page scrolls to the current error and the report remains readable when printed. Use [the shared colors](design-tokens.md) throughout.
