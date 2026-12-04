@@ -1,0 +1,7 @@
+[project]
+name = "boutique-size-pack-planner"
+description = "Small clothing shop size pack purchasing"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
