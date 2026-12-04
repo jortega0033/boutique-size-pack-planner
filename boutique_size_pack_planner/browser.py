@@ -1,3 +1,3 @@
-"""Planned for BP-05. Build the shop order comparison screens."""
+"""Build the thin offline viewer and export. Planned work for BP-06 (#7)."""
 
-TICKET = "BP-05"
+TICKET = "BP-06"
